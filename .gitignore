@@ -1,0 +1,31 @@
+# Збірка
+build/
+build-*/
+*.o
+*.obj
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+Makefile*
+*.exe
+*.app
+StrahovaCompany
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+.qmake.stash
+CMakeLists.txt.user
+
+# База даних (створюється під час роботи)
+*.db
+*.sqlite
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Тимчасові файли скриптів документації
+docs/__pycache__/
+*.pyc
